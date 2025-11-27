@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+      font-family: 'Roboto', sans-serif;
+      min-height: 100vh;
+      margin: 0;
+      padding: 0;
+      background: #393E46;
+    }
+
+    p {
+      font-size: 36px;
+    }
+
+
+    /* NAVIGATION BAR */
+    .navbar {
+      background-color: darkred;
+      padding: 50px;
+      color: #fff;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+    }
+
+    .navbar a {
+      color: #fff;
+      text-decoration: none;
+      margin-right: 24px;
+      font-weight: bold;
+      transition: color 0.2s;
+    }
+    .navbar a:hover {
+      color: goldenrod;
+    }
+
+
+    /* SEARCH BAR */
+    .search-container {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      margin: 32px 0 24px 0;
+    }
+    
+    .search-container input {
+      width: 350px;
+      padding: 16px 24px;
+      border: none;
+      border-radius: 32px;
+      font-size: 16px;
+      margin-right: 24px;
+    }
+
+    .search-container button {
+      height: 48px;
+      width: 120px;
+      padding: 0 24px;
+      font-size: 18px;
+      border-radius: 32px;
+      cursor: pointer;
+      
+    }
+
+    /* MOVIES */
+    .movies {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: flex-start;
+      flex: 1 1 calc(33.333% - 24px);
+      gap: 24px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .movie__card {
+      flex: 1 1 calc(33.333% - 24px);
+      background: #222831;
+      border-radius: 16px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.07);
+      padding: 32px;
+      text-align: center;
+      pointer-events: none;
+      transition: box-shadow 0.2s;
+    }
+
+    .movie__card:hover {
+      box-shadow: 0 4px 14px rgba(33,150,243,0.17);
+    }
+
+    .movie__img {
+      width: 300px;
+      height: 500px;
+      object-fit: contain;
+      margin-bottom: 8px;
+      pointer-events: none;
+      cursor: pointer;
+    }
+
+    .movie__title {
+      font-size: 20px;
+      margin-bottom: 8px;
+      color: lightgray;
+    }
+
+    .movie__year {
+      color: #2196F3;
+      font-weight: bold;
+      margin-bottom: 16px;
+    }
+    
