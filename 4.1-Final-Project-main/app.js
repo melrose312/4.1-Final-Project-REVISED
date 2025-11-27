@@ -13,7 +13,7 @@ if(searchFromParams) {
 }
 
 async function main() {
-  if (!searchValue && !searchFromParams) return (movieList.innerHTML = "<p>Enter a Movie Title</p>");
+  if (!searchValue && !searchFromParams) return (movieList.innerHTML = "<p>Enter a Movie Title!</p>");
   const movies = await fetch(
     `http://www.omdbapi.com/?apikey=4c277607&s=${searchFromParams || searchValue}`
   );
@@ -40,8 +40,8 @@ function runSearch() {
 
 function showMovieInfo(moviesData) {
   localStorage.setItem("imdbID", moviesData);
-  // template string re-routes to actual URL of the webpage
-  window.location.href = `${window.location.origin}/movie.html`;
+  window.location.href = "movie.html";
+  // window.location.href = `${window.location.origin}/movie.html`;
 }
 
 function moviesDataHTML(moviesData) {
