@@ -35,9 +35,6 @@ function onSearchChange(event) {
 function runSearch() {
   searchValue = document.getElementById("searchInput").value.trim();
   console.log("Searching for: ", searchValue); 
-  //get movie result[0].imdbID;
-  // localStorage.setItem("movieData", movieID);
-  // window.refresh();
   main();
 }
 
@@ -55,5 +52,11 @@ function moviesDataHTML(moviesData) {
       <div class="movie__year">${moviesData.Year}</div>
       </div>`;
 }
+
+searchInput.addEventListener('keydown', function(event) {
+  if (event.key === 'Enter') {
+    runSearch();
+  }
+});
 
 
